@@ -1,379 +1,803 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portafolio de Kenneth Carter, estudiante de Desarrollo y Gestión de Software enfocado en aplicaciones web, móviles y soluciones con bases de datos.">
+    <meta name="description" content="Kenneth Carter — Desarrollador de Software Junior enfocado en backend, full-stack, contenedores (Docker/Podman), automatización con webhooks e IoT.">
     <meta name="author" content="Kenneth Carter">
-    <meta name="theme-color" content="#111111">
+    <meta name="theme-color" content="#0b0d10">
     <meta name="robots" content="index, follow">
 
     <meta property="og:type" content="website">
     <meta property="og:locale" content="es_PA">
-    <meta property="og:title" content="Kenneth Carter | Desarrollador de software en formación">
-    <meta property="og:description" content="Proyectos web, móviles y de escritorio construidos con Kotlin, PHP, C#, JavaScript y bases de datos.">
+    <meta property="og:title" content="Kenneth Carter — Backend &amp; Full-Stack Developer">
+    <meta property="og:description" content="Portafolio técnico: Java, Python, PHP, C#, Kotlin, Docker/Podman, webhooks, MQTT y bases de datos relacionales.">
     <meta property="og:url" content="https://kennethcarter1.github.io/Portafolio/">
-    <meta property="og:image" content="https://kennethcarter1.github.io/Portafolio/assets/images/portada-portafolio.png">
-    <meta property="og:image:type" content="image/png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Portafolio de Kenneth Carter, desarrollador de software en formación">
-
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Kenneth Carter | Desarrollador de software en formación">
-    <meta name="twitter:description" content="Proyectos web, móviles y de escritorio construidos durante mi formación.">
-    <meta name="twitter:image" content="https://kennethcarter1.github.io/Portafolio/assets/images/portada-portafolio.png">
 
     <link rel="canonical" href="https://kennethcarter1.github.io/Portafolio/">
     <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
-    <link rel="stylesheet" href="css/styles.css">
-    <title>Kenneth Carter | Desarrollador de software</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css?v=6">
+    <title>Kenneth Carter — Desarrollador de Software</title>
 </head>
 <body>
-    <a class="enlace-saltar" href="#contenido-principal">Saltar al contenido</a>
-    <div class="fondo-punteado" aria-hidden="true"></div>
+    <a class="skip-link" href="#canvas">Saltar al contenido</a>
 
-    <header class="cabecera" id="cabecera">
-        <nav class="navegacion contenedor" aria-label="Navegación principal">
-            <a class="marca" href="#inicio" aria-label="Ir al inicio">
-                <img class="marca-foto" src="assets/images/fondo.webp" alt="" width="1200" height="960">
-                <span class="marca-texto">Kenneth Carter</span>
-            </a>
-
-            <button class="boton-menu" type="button" aria-expanded="false" aria-controls="lista-navegacion" aria-label="Abrir menú de navegación">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-
-            <ul class="lista-navegacion" id="lista-navegacion">
-                <li><a class="enlace-navegacion activo" href="#inicio">Inicio</a></li>
-                <li><a class="enlace-navegacion" href="#sobre-mi">Sobre mí</a></li>
-                <li><a class="enlace-navegacion" href="#formacion">Formación</a></li>
-                <li><a class="enlace-navegacion" href="#proyectos">Proyectos</a></li>
-                <li><a class="enlace-navegacion enlace-contacto" href="#contacto">Contacto</a></li>
-            </ul>
-        </nav>
+    <!-- Barra móvil compacta (solo pantallas < 1024px) -->
+    <header class="mobile-bar">
+        <a class="mobile-brand" href="#perfil">
+            <span class="monogram" aria-hidden="true">KC</span>
+            <span>KENNETH CARTER</span>
+        </a>
+        <button class="mobile-menu-btn" id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="sidebar" aria-label="Abrir navegación">
+            MENÚ
+        </button>
     </header>
 
-    <main id="contenido-principal">
-        <section class="portada seccion" id="inicio" aria-labelledby="titulo-principal">
-            <div class="contenedor portada-contenido">
-                <div class="portada-texto" data-aparecer>
-                    <p class="saludo">Hola, soy Kenneth</p>
-                    <h1 id="titulo-principal">Construyo soluciones digitales <span>claras y funcionales.</span></h1>
-                    <p class="portada-descripcion">
-                        Estudiante de Desarrollo y Gestión de Software con experiencia académica en aplicaciones web, móviles y de escritorio. Convierto problemas en productos útiles, paso a paso.
-                    </p>
-
-                    <div class="grupo-botones">
-                        <a class="boton boton-primario" href="#proyectos">
-                            Ver proyectos
-                            <i class="fa-solid fa-arrow-down" aria-hidden="true"></i>
-                        </a>
-                        <a class="boton boton-secundario" href="assets/documents/HV.pdf" download>
-                            Descargar CV
-                            <i class="fa-solid fa-download" aria-hidden="true"></i>
-                        </a>
-                    </div>
-
-                    <div class="redes-portada" aria-label="Redes y contacto">
-                        <a href="https://github.com/KennethCarter1" target="_blank" rel="noopener noreferrer" aria-label="Perfil de Kenneth en GitHub">
-                            <i class="fa-brands fa-github" aria-hidden="true"></i>
-                            <span>GitHub</span>
-                        </a>
-                        <a href="https://www.linkedin.com/in/kenneth-carter-214a4a28b/" target="_blank" rel="noopener noreferrer" aria-label="Perfil de Kenneth en LinkedIn">
-                            <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
-                            <span>LinkedIn</span>
-                        </a>
-                        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=kenneth.jared1004%40gmail.com&amp;su=Hola%20Kenneth" aria-label="Escribir a Kenneth en Gmail">
-                            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
-                            <span>Correo</span>
-                        </a>
+    <div class="shell">
+        <!-- RAIL IZQUIERDO FIJO DE IDENTIDAD Y NAVEGACIÓN -->
+        <aside class="sidebar" id="sidebar" aria-label="Navegación y perfil">
+            <div class="sidebar-top">
+                <div class="identity">
+                    <img class="identity-photo" src="assets/images/fondo.webp" alt="Kenneth Carter" width="1200" height="960">
+                    <div>
+                        <p class="identity-name">KENNETH CARTER</p>
+                        <p class="identity-role">Backend &amp; Full-Stack</p>
                     </div>
                 </div>
 
-                <div class="portada-visual" data-aparecer>
-                    <div class="marco-retrato">
-                        <div class="circulo-retrato" aria-hidden="true"></div>
-                        <img src="assets/images/fondo.webp" alt="Retrato de Kenneth Carter" width="1200" height="960">
-                        <div class="tarjeta-flotante tarjeta-codigo" aria-hidden="true">
-                            <i class="fa-solid fa-code"></i>
-                            <span>Aprender</span>
-                        </div>
-                        <div class="tarjeta-flotante tarjeta-solucion" aria-hidden="true">
-                            <i class="fa-solid fa-check"></i>
-                            <span>Construir</span>
-                        </div>
-                    </div>
-                </div>
+                <p class="identity-bio">
+                    Estudiante de 3.er año en Desarrollo y Gestión de Software (UTP). Enfoque en sistemas backend, contenedores Docker/Podman e integración de servicios.
+                </p>
+
+                <nav class="rail-nav" aria-label="Secciones del portafolio">
+                    <a class="rail-link is-active" href="#perfil"><span class="rail-num">01</span><span>Perfil</span></a>
+                    <a class="rail-link" href="#proyectos"><span class="rail-num">02</span><span>Proyectos</span></a>
+                    <a class="rail-link" href="#archivo"><span class="rail-num">03</span><span>Archivo</span></a>
+                    <a class="rail-link" href="#trayectoria"><span class="rail-num">04</span><span>Trayectoria</span></a>
+                    <a class="rail-link" href="#stack"><span class="rail-num">05</span><span>Stack</span></a>
+                    <a class="rail-link" href="#contacto"><span class="rail-num">06</span><span>Contacto</span></a>
+                </nav>
             </div>
-        </section>
 
-        <section class="sobre-mi seccion seccion-oscura" id="sobre-mi" aria-labelledby="titulo-sobre-mi">
-            <div class="contenedor">
-                <div class="encabezado-seccion encabezado-claro" data-aparecer>
-                    <p class="sobrelinea">Sobre mí</p>
-                    <h2 id="titulo-sobre-mi">Aprender haciendo es parte de mi proceso.</h2>
+            <div class="sidebar-bottom">
+                <a class="cv-btn" href="assets/documents/Kenneth_CarterDGS.pdf" download="Kenneth_CarterDGS.pdf">
+                    Descargar CV (PDF) ↗
+                </a>
+
+                <div class="rail-socials" aria-label="Enlaces externos">
+                    <a href="https://github.com/KennethCarter1" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                    <a href="https://www.linkedin.com/in/kenneth-carter-214a4a28b/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                    <a href="mailto:kenneth.jared1004@gmail.com">Correo ↗</a>
                 </div>
 
-                <div class="sobre-mi-cuadricula">
-                    <div class="historia" data-aparecer>
-                        <p class="texto-destacado">
-                            Me interesa crear software que se entienda, funcione bien y resuelva una necesidad real.
-                        </p>
-                        <p>
-                            Durante mi formación he trabajado en proyectos web, aplicaciones Android, soluciones con API y sistemas conectados a bases de datos. Cada proyecto me ha enseñado a analizar mejor, organizar el código y probar antes de entregar.
-                        </p>
-                        <p>
-                            También cuento con experiencia complementaria en telecomunicaciones y mantenimiento técnico, una base que fortaleció mi atención al detalle y mi forma práctica de resolver problemas.
-                        </p>
+                <p class="rail-location">Ciudad de Panamá, Panamá</p>
+            </div>
+        </aside>
+
+        <!-- LIENZO PRINCIPAL DE INGENIERÍA -->
+        <main class="canvas" id="canvas">
+            <!-- 01 / PERFIL -->
+            <section class="panel panel-hero" id="perfil" aria-labelledby="titulo-perfil">
+                <p class="kicker">01 / PERFIL TÉCNICO</p>
+                <h1 id="titulo-perfil">
+                    Construyo sistemas backend, despliegues en contenedores e integraciones listas para operar.
+                </h1>
+                <p class="lead">
+                    Desarrollador de software junior especializado en <strong>Java, Python, PHP, C#</strong> y bases de datos relacionales (<strong>MySQL, SQL Server y PostgreSQL</strong>). Experiencia práctica aislando servicios con <strong>Docker y Podman</strong>, automatizando flujos con <strong>webhooks</strong> y conectando telemetría <strong>IoT sobre MQTT</strong>, respaldada por experiencia previa en redes y soporte técnico.
+                </p>
+
+                <div class="hero-cta">
+                    <a class="btn-solid" href="#proyectos">Ver arquitectura y proyectos</a>
+                    <a class="btn-outline" href="#contacto">Contactar</a>
+                </div>
+
+                <div class="capabilities" aria-label="Capacidades principales">
+                    <div class="cap-cell">
+                        <span class="cap-label">BACKEND &amp; DATOS</span>
+                        <p class="cap-value">Java 17 · Python · PHP · C# · MySQL · SQL Server · PostgreSQL</p>
+                    </div>
+                    <div class="cap-cell">
+                        <span class="cap-label">CONTENEDORES &amp; CALIDAD</span>
+                        <p class="cap-value">Docker · Podman · Linux · SSL · Apache JMeter · OWASP ZAP</p>
+                    </div>
+                    <div class="cap-cell">
+                        <span class="cap-label">AUTOMATIZACIÓN &amp; IOT</span>
+                        <p class="cap-value">Webhooks · Zoho Flow · EMQX Cloud · MQTT · MicroPython</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 02 / PROYECTOS -->
+            <section class="panel" id="proyectos" aria-labelledby="titulo-proyectos">
+                <div class="panel-head">
+                    <div>
+                        <p class="kicker">02 / PROYECTOS Y ARQUITECTURA</p>
+                        <h2 id="titulo-proyectos">Sistemas desarrollados y casos técnicos.</h2>
                     </div>
 
-                    <div class="metodo-trabajo" data-aparecer>
-                        <h3>Cómo trabajo</h3>
-                        <ol class="lista-metodo">
-                            <li><span>01</span><p><strong>Analizo</strong> el problema y sus necesidades.</p></li>
-                            <li><span>02</span><p><strong>Organizo</strong> una solución clara y alcanzable.</p></li>
-                            <li><span>03</span><p><strong>Construyo</strong> de forma ordenada y gradual.</p></li>
-                            <li><span>04</span><p><strong>Pruebo</strong>, corrijo y sigo mejorando.</p></li>
+                    <div class="controls">
+                        <div class="filter-group" role="group" aria-label="Filtrar proyectos">
+                            <button class="f-btn is-active" type="button" data-filter="all" aria-pressed="true">Todos</button>
+                            <button class="f-btn" type="button" data-filter="backend" aria-pressed="false">Backend</button>
+                            <button class="f-btn" type="button" data-filter="devops" aria-pressed="false">DevOps</button>
+                            <button class="f-btn" type="button" data-filter="iot-mobile" aria-pressed="false">IoT / Móvil</button>
+                        </div>
+                        <button class="expand-all-btn" id="expand-all" type="button" aria-expanded="false">Expandir fichas</button>
+                    </div>
+                </div>
+
+                <!-- PROYECTO INSIGNIA DESTACADO -->
+                <article class="spotlight" data-category="backend devops">
+                    <div class="spotlight-head">
+                        <span class="badge-accent">PROYECTO DESTACADO · 2026</span>
+                        <a class="code-link" href="https://github.com/Death272004/Tr-mites-Migratorios" target="_blank" rel="noopener noreferrer">Repositorio GitHub ↗</a>
+                    </div>
+
+                    <div class="spotlight-grid">
+                        <div class="spotlight-copy">
+                            <h3>Plataforma Interoperable de Trámites Migratorios</h3>
+                            <p>
+                                Plataforma web para centralizar expedientes migratorios, validación documental protegida por roles y trazabilidad de verificaciones entre áreas institucionales.
+                            </p>
+                            <dl class="dossier-grid">
+                                <div>
+                                    <dt>Arquitectura</dt>
+                                    <dd>Java 17 con Spring Boot, PostgreSQL y entorno reproducible mediante Docker Compose, validado con pruebas automatizadas, Apache JMeter y OWASP ZAP.</dd>
+                                </div>
+                                <div>
+                                    <dt>Mi rol</dt>
+                                    <dd>Scrum Master, DevOps y contribuidor principal: orquestación de contenedores, integración continua, documentación operativa y cierre del MVP en Sprint 7.</dd>
+                                </div>
+                            </dl>
+                            <ul class="chips">
+                                <li>Java 17</li>
+                                <li>Spring Boot</li>
+                                <li>PostgreSQL</li>
+                                <li>Docker Compose</li>
+                                <li>JMeter</li>
+                                <li>OWASP ZAP</li>
+                            </ul>
+                        </div>
+
+                        <div class="spotlight-side">
+                            <div class="diagram-box" aria-hidden="true">
+                                <svg viewBox="0 0 420 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect x="16" y="20" width="114" height="52" stroke="currentColor" stroke-width="1.2"/>
+                                    <text x="73" y="43" text-anchor="middle" fill="currentColor" font-size="10" font-weight="700" letter-spacing="1">WEB CLIENT</text>
+                                    <text x="73" y="59" text-anchor="middle" fill="currentColor" opacity="0.6" font-size="9">Roles &amp; Docs</text>
+
+                                    <line x1="130" y1="46" x2="154" y2="46" stroke="#7aa7db" stroke-width="1.5"/>
+                                    <polygon points="154,46 147,42 147,50" fill="#7aa7db"/>
+
+                                    <rect x="155" y="20" width="114" height="52" stroke="#7aa7db" stroke-width="1.5"/>
+                                    <text x="212" y="43" text-anchor="middle" fill="currentColor" font-size="10" font-weight="700" letter-spacing="1">SPRING BOOT</text>
+                                    <text x="212" y="59" text-anchor="middle" fill="currentColor" opacity="0.6" font-size="9">Java 17 · API</text>
+
+                                    <line x1="269" y1="46" x2="292" y2="46" stroke="#7aa7db" stroke-width="1.5"/>
+                                    <polygon points="292,46 285,42 285,50" fill="#7aa7db"/>
+
+                                    <rect x="293" y="20" width="111" height="52" stroke="currentColor" stroke-width="1.2"/>
+                                    <text x="348" y="43" text-anchor="middle" fill="currentColor" font-size="10" font-weight="700" letter-spacing="1">POSTGRESQL</text>
+                                    <text x="348" y="59" text-anchor="middle" fill="currentColor" opacity="0.6" font-size="9">Expedientes</text>
+
+                                    <rect x="16" y="102" width="388" height="44" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4"/>
+                                    <text x="210" y="128" text-anchor="middle" fill="#7aa7db" font-size="9.5" font-weight="700" letter-spacing="1.4">DOCKER COMPOSE · PIPELINE CI/CD</text>
+
+                                    <rect x="16" y="170" width="186" height="40" stroke="currentColor" stroke-width="1"/>
+                                    <text x="109" y="194" text-anchor="middle" fill="currentColor" font-size="9.5" font-weight="600" letter-spacing="0.8">156 TESTS + JMETER</text>
+
+                                    <rect x="218" y="170" width="186" height="40" stroke="currentColor" stroke-width="1"/>
+                                    <text x="311" y="194" text-anchor="middle" fill="currentColor" font-size="9.5" font-weight="600" letter-spacing="0.8">AUDITORÍA OWASP ZAP</text>
+                                </svg>
+                            </div>
+
+                            <div class="metrics-row">
+                                <div>
+                                    <strong>219</strong>
+                                    <span>Commits</span>
+                                </div>
+                                <div>
+                                    <strong>156</strong>
+                                    <span>Pruebas en verde</span>
+                                </div>
+                                <div>
+                                    <strong>Sprint 7</strong>
+                                    <span>Entrega MVP</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- LISTA INTERACTIVA DE FICHAS TÉCNICAS (02–08) -->
+                <div class="accordion-list" id="accordion-list">
+                    <!-- 02: SENNIAF-SGA -->
+                    <article class="acc-item is-open" data-category="backend">
+                        <div class="acc-summary">
+                            <div class="acc-left">
+                                <span class="acc-num">02</span>
+                                <div>
+                                    <h3>SENNIAF-SGA — Gestión Tutelar y Notaría Digital</h3>
+                                    <p class="acc-one-line">Gobernanza tutelar, foliado PDF inalterable con SHA-256, cifrado AES-256-GCM y auditoría forense (UTP FISC).</p>
+                                </div>
+                            </div>
+                            <div class="acc-right">
+                                <span class="acc-year">2026</span>
+                                <button class="acc-toggle" type="button" aria-expanded="true">Ocultar −</button>
+                            </div>
+                        </div>
+                        <div class="acc-detail">
+                            <div class="detail-grid">
+                                <dl class="dossier-grid">
+                                    <div>
+                                        <dt>Problema</dt>
+                                        <dd>Garantizar confidencialidad, integridad documental y no repudio en expedientes tutelares y adopciones bajo las Leyes 46/2013 y 81/2019.</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Arquitectura</dt>
+                                        <dd>API en Python + PostgreSQL 16, autenticación OWASP ASVS (Scrypt, 2FA por SMTP, JWT HS256), cifrado en reposo AES-256-GCM y bitácora Hash-Chaining con trigger WORM.</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Mi rol</dt>
+                                        <dd>Participación en el equipo de ingeniería en diseño técnico, validación funcional y pruebas del sistema integral sobre PostgreSQL 16.</dd>
+                                    </div>
+                                </dl>
+                                <div class="detail-visual diagram-box" aria-hidden="true">
+                                    <svg viewBox="0 0 360 170" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <rect x="14" y="16" width="154" height="46" stroke="currentColor" stroke-width="1.2"/>
+                                        <text x="91" y="37" text-anchor="middle" fill="currentColor" font-size="9.5" font-weight="700">OWASP ASVS · 2FA</text>
+                                        <text x="91" y="51" text-anchor="middle" fill="currentColor" opacity="0.6" font-size="8.5">Scrypt + JWT HS256</text>
+
+                                        <rect x="192" y="16" width="154" height="46" stroke="#7aa7db" stroke-width="1.4"/>
+                                        <text x="269" y="37" text-anchor="middle" fill="currentColor" font-size="9.5" font-weight="700">NOTARÍA DIGITAL</text>
+                                        <text x="269" y="51" text-anchor="middle" fill="currentColor" opacity="0.6" font-size="8.5">Foliado PDF · SHA-256</text>
+
+                                        <line x1="91" y1="62" x2="91" y2="96" stroke="currentColor" stroke-width="1.2"/>
+                                        <line x1="269" y1="62" x2="269" y2="96" stroke="#7aa7db" stroke-width="1.2"/>
+
+                                        <rect x="14" y="98" width="332" height="54" stroke="currentColor" stroke-width="1.3"/>
+                                        <text x="180" y="122" text-anchor="middle" fill="#7aa7db" font-size="10" font-weight="700" letter-spacing="1">POSTGRESQL 16 · AES-256-GCM</text>
+                                        <text x="180" y="139" text-anchor="middle" fill="currentColor" opacity="0.65" font-size="8.5">Bitácora inmutable WORM + Acta Pericial</text>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="detail-footer">
+                                <ul class="chips">
+                                    <li>Python</li>
+                                    <li>PostgreSQL 16</li>
+                                    <li>AES-256-GCM</li>
+                                    <li>SHA-256</li>
+                                    <li>OWASP ASVS</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 03: Webhooks / Zoho Flow -->
+                    <article class="acc-item is-open" data-category="devops">
+                        <div class="acc-summary">
+                            <div class="acc-left">
+                                <span class="acc-num">03</span>
+                                <div>
+                                    <h3>Automatización de Facturación con Webhooks</h3>
+                                    <p class="acc-one-line">Sincronización en tiempo real de eventos de facturación desde Zoho Books hacia Google Sheets mediante Zoho Flow.</p>
+                                </div>
+                            </div>
+                            <div class="acc-right">
+                                <span class="acc-year">2026</span>
+                                <button class="acc-toggle" type="button" aria-expanded="true">Ocultar −</button>
+                            </div>
+                        </div>
+                        <div class="acc-detail">
+                            <div class="detail-grid">
+                                <dl class="dossier-grid">
+                                    <div>
+                                        <dt>Problema</dt>
+                                        <dd>El traspaso manual de facturas entre sistemas contables y hojas de control generaba retrasos y errores de transcripción.</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Arquitectura</dt>
+                                        <dd>Pipeline orientado a eventos con webhooks HTTP desde Zoho Books, transformación JSON en Zoho Flow y escritura inmediata en Google Sheets.</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Mi rol</dt>
+                                        <dd>Diseño e implementación completa del flujo, validación de integridad extremo a extremo y documentación técnica.</dd>
+                                    </div>
+                                </dl>
+                                <div class="detail-visual diagram-box" aria-hidden="true">
+                                    <svg viewBox="0 0 360 170" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <rect x="14" y="54" width="96" height="58" stroke="currentColor" stroke-width="1.2"/>
+                                        <text x="62" y="80" text-anchor="middle" fill="currentColor" font-size="9.5" font-weight="700">ZOHO BOOKS</text>
+                                        <text x="62" y="96" text-anchor="middle" fill="currentColor" opacity="0.6" font-size="8.5">Evento</text>
+
+                                        <line x1="110" y1="83" x2="132" y2="83" stroke="#7aa7db" stroke-width="1.5"/>
+                                        <polygon points="132,83 125,79 125,87" fill="#7aa7db"/>
+
+                                        <rect x="133" y="54" width="94" height="58" stroke="#7aa7db" stroke-width="1.5"/>
+                                        <text x="180" y="80" text-anchor="middle" fill="#7aa7db" font-size="9.5" font-weight="700">ZOHO FLOW</text>
+                                        <text x="180" y="96" text-anchor="middle" fill="currentColor" opacity="0.6" font-size="8.5">Webhook</text>
+
+                                        <line x1="227" y1="83" x2="249" y2="83" stroke="#7aa7db" stroke-width="1.5"/>
+                                        <polygon points="249,83 242,79 242,87" fill="#7aa7db"/>
+
+                                        <rect x="250" y="54" width="96" height="58" stroke="currentColor" stroke-width="1.2"/>
+                                        <text x="298" y="80" text-anchor="middle" fill="currentColor" font-size="9.5" font-weight="700">G. SHEETS</text>
+                                        <text x="298" y="96" text-anchor="middle" fill="currentColor" opacity="0.6" font-size="8.5">Sync vivo</text>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="detail-footer">
+                                <ul class="chips">
+                                    <li>Webhooks</li>
+                                    <li>Zoho Flow</li>
+                                    <li>Zoho Books</li>
+                                    <li>Google Sheets</li>
+                                    <li>JSON</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 04: dotProject Docker/Podman -->
+                    <article class="acc-item" data-category="devops">
+                        <div class="acc-summary">
+                            <div class="acc-left">
+                                <span class="acc-num">04</span>
+                                <div>
+                                    <h3>Despliegue de Aplicación Web en Contenedores (dotProject)</h3>
+                                    <p class="acc-one-line">Aislamiento reproducible de dotProject y MySQL sobre Linux con redes internas y volúmenes persistentes.</p>
+                                </div>
+                            </div>
+                            <div class="acc-right">
+                                <span class="acc-year">2025 – 2026</span>
+                                <button class="acc-toggle" type="button" aria-expanded="false">Detalles +</button>
+                            </div>
+                        </div>
+                        <div class="acc-detail">
+                            <div class="detail-grid">
+                                <dl class="dossier-grid">
+                                    <div>
+                                        <dt>Problema</dt>
+                                        <dd>Asegurar portabilidad y estabilidad en entornos Linux para una aplicación web con dependencias específicas de MySQL.</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Arquitectura</dt>
+                                        <dd>Contenedores independientes en Docker y Podman conectados por red privada interna con volúmenes persistentes para base de datos.</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Mi rol</dt>
+                                        <dd>Despliegue completo, configuración de redes, persistencia de volúmenes y resolución de dependencias.</dd>
+                                    </div>
+                                </dl>
+                                <div class="detail-visual diagram-box" aria-hidden="true">
+                                    <svg viewBox="0 0 360 170" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <rect x="14" y="14" width="332" height="142" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4"/>
+                                        <text x="26" y="32" fill="#7aa7db" font-size="8.5" font-weight="700" letter-spacing="1.2">DOCKER / PODMAN · RED INTERNA</text>
+
+                                        <rect x="28" y="48" width="132" height="52" stroke="#7aa7db" stroke-width="1.4"/>
+                                        <text x="94" y="72" text-anchor="middle" fill="currentColor" font-size="10" font-weight="700">DOTPROJECT</text>
+                                        <text x="94" y="88" text-anchor="middle" fill="currentColor" opacity="0.6" font-size="8.5">Contenedor Web</text>
+
+                                        <line x1="160" y1="74" x2="198" y2="74" stroke="#7aa7db" stroke-width="1.4"/>
+                                        <polygon points="198,74 191,70 191,78" fill="#7aa7db"/>
+
+                                        <rect x="199" y="48" width="132" height="52" stroke="currentColor" stroke-width="1.2"/>
+                                        <text x="265" y="72" text-anchor="middle" fill="currentColor" font-size="10" font-weight="700">MYSQL</text>
+                                        <text x="265" y="88" text-anchor="middle" fill="currentColor" opacity="0.6" font-size="8.5">Contenedor BD</text>
+
+                                        <rect x="199" y="114" width="132" height="28" stroke="currentColor" stroke-width="1"/>
+                                        <text x="265" y="132" text-anchor="middle" fill="currentColor" font-size="8.5" font-weight="600">VOLUMEN PERSISTENTE</text>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="detail-footer">
+                                <ul class="chips">
+                                    <li>Docker</li>
+                                    <li>Podman</li>
+                                    <li>MySQL</li>
+                                    <li>Linux</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 05: Cadena de Frío IoT -->
+                    <article class="acc-item" data-category="iot-mobile">
+                        <div class="acc-summary">
+                            <div class="acc-left">
+                                <span class="acc-num">05</span>
+                                <div>
+                                    <h3>Sistema IoT para Cadena de Frío Farmacéutica</h3>
+                                    <p class="acc-one-line">Control térmico 2 °C – 8 °C con Raspberry Pi Pico W, EMQX Cloud MQTT, respaldo MicroSD y SQLite.</p>
+                                </div>
+                            </div>
+                            <div class="acc-right">
+                                <span class="acc-year">2026</span>
+                                <button class="acc-toggle" type="button" aria-expanded="false">Detalles +</button>
+                            </div>
+                        </div>
+                        <div class="acc-detail">
+                            <div class="detail-grid">
+                                <dl class="dossier-grid">
+                                    <div>
+                                        <dt>Problema</dt>
+                                        <dd>Mantener vigilancia térmica continua de biológicos (2 °C – 8 °C) con respuesta automática de actuadores y cero pérdida de lecturas ante desconexión.</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Arquitectura</dt>
+                                        <dd>MicroPython en Pico W (Wokwi) con sensores DHT22/NTC/LDR/PIR, respaldo temporal en MicroSD, broker EMQX MQTT, receptor Python + SQLite y ThingSpeak/TalkBack.</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Mi rol</dt>
+                                        <dd>Diseño del firmware modular, tópicos MQTT, respaldo offline en MicroSD y servicio receptor con persistencia SQLite.</dd>
+                                    </div>
+                                </dl>
+                                <div class="detail-visual diagram-box" aria-hidden="true">
+                                    <svg viewBox="0 0 360 170" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <rect x="14" y="24" width="102" height="50" stroke="currentColor" stroke-width="1.2"/>
+                                        <text x="65" y="47" text-anchor="middle" fill="currentColor" font-size="9.5" font-weight="700">PICO W</text>
+                                        <text x="65" y="62" text-anchor="middle" fill="currentColor" opacity="0.6" font-size="8.5">2–8 °C + SD</text>
+
+                                        <line x1="116" y1="49" x2="138" y2="49" stroke="#7aa7db" stroke-width="1.4"/>
+                                        <polygon points="138,49 131,45 131,53" fill="#7aa7db"/>
+
+                                        <rect x="139" y="24" width="90" height="50" stroke="#7aa7db" stroke-width="1.5"/>
+                                        <text x="184" y="47" text-anchor="middle" fill="#7aa7db" font-size="9.5" font-weight="700">EMQX</text>
+                                        <text x="184" y="62" text-anchor="middle" fill="currentColor" opacity="0.6" font-size="8.5">MQTT Cloud</text>
+
+                                        <line x1="229" y1="49" x2="251" y2="49" stroke="#7aa7db" stroke-width="1.4"/>
+                                        <polygon points="251,49 244,45 244,53" fill="#7aa7db"/>
+
+                                        <rect x="252" y="24" width="94" height="50" stroke="currentColor" stroke-width="1.2"/>
+                                        <text x="299" y="47" text-anchor="middle" fill="currentColor" font-size="9.5" font-weight="700">PYTHON</text>
+                                        <text x="299" y="62" text-anchor="middle" fill="currentColor" opacity="0.6" font-size="8.5">SQLite</text>
+
+                                        <rect x="139" y="106" width="207" height="40" stroke="currentColor" stroke-width="1"/>
+                                        <text x="242" y="130" text-anchor="middle" fill="currentColor" font-size="9" font-weight="600">THINGSPEAK &amp; TALKBACK</text>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="detail-footer">
+                                <ul class="chips">
+                                    <li>Python</li>
+                                    <li>MicroPython</li>
+                                    <li>MQTT · EMQX</li>
+                                    <li>SQLite</li>
+                                    <li>ThingSpeak</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 06: Elyra -->
+                    <article class="acc-item" data-category="backend devops">
+                        <div class="acc-summary">
+                            <div class="acc-left">
+                                <span class="acc-num">06</span>
+                                <div>
+                                    <h3>Elyra — Plataforma de Catálogo y Recomendaciones</h3>
+                                    <p class="acc-one-line">Aplicación web PHP/MySQL con roles, servicios SOAP y despliegue en producción (elyra.social) con SSL.</p>
+                                </div>
+                            </div>
+                            <div class="acc-right">
+                                <span class="acc-year">2026</span>
+                                <a class="code-link" href="https://github.com/KennethCarter1/Elyra-Web-Anime-Peliculas-Series" target="_blank" rel="noopener noreferrer">Código ↗</a>
+                                <button class="acc-toggle" type="button" aria-expanded="false">Detalles +</button>
+                            </div>
+                        </div>
+                        <div class="acc-detail">
+                            <div class="detail-grid">
+                                <dl class="dossier-grid">
+                                    <div>
+                                        <dt>Problema</dt>
+                                        <dd>Unificar autenticación por roles, personalización por preferencias, comentarios y administración de catálogo audiovisual.</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Arquitectura</dt>
+                                        <dd>MVC en PHP y JavaScript sobre MySQL, sesiones y cookies, servicios web SOAP (XML/JSON) y publicación en dominio propio con hosting y SSL.</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Mi rol</dt>
+                                        <dd>Desarrollo backend y frontend, diseño relacional, configuración de dominio, alojamiento web y SSL en producción.</dd>
+                                    </div>
+                                </dl>
+                                <div class="detail-visual photo-box">
+                                    <img src="assets/images/proyectos/elyra-fondo.webp" alt="Interfaz de Elyra" width="1200" height="800" loading="lazy">
+                                </div>
+                            </div>
+                            <div class="detail-footer">
+                                <ul class="chips">
+                                    <li>PHP</li>
+                                    <li>JavaScript</li>
+                                    <li>MySQL</li>
+                                    <li>SOAP</li>
+                                    <li>Hosting &amp; SSL</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 07: Alethea -->
+                    <article class="acc-item" data-category="iot-mobile">
+                        <div class="acc-summary">
+                            <div class="acc-left">
+                                <span class="acc-num">07</span>
+                                <div>
+                                    <h3>Alethea — Gestión de Biblioteca Móvil</h3>
+                                    <p class="acc-one-line">App Android nativa en Kotlin y SQLite para catálogo de libros, préstamos, favoritos y perfiles.</p>
+                                </div>
+                            </div>
+                            <div class="acc-right">
+                                <span class="acc-year">2026</span>
+                                <a class="code-link" href="https://github.com/KennethCarter1/Alethea" target="_blank" rel="noopener noreferrer">Código ↗</a>
+                                <button class="acc-toggle" type="button" aria-expanded="false">Detalles +</button>
+                            </div>
+                        </div>
+                        <div class="acc-detail">
+                            <div class="detail-grid">
+                                <dl class="dossier-grid">
+                                    <div>
+                                        <dt>Problema</dt>
+                                        <dd>Administrar inventario bibliográfico, préstamos activos y consultas de usuarios directamente desde dispositivos Android sin dependencia de red.</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Arquitectura</dt>
+                                        <dd>Aplicación nativa en Kotlin con layouts XML, navegación entre actividades y persistencia relacional en SQLite.</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Mi rol</dt>
+                                        <dd>Implementación de perfil, préstamos, catálogo, favoritos, vista de detalle y apoyo en base de datos.</dd>
+                                    </div>
+                                </dl>
+                                <div class="detail-visual logo-box">
+                                    <img src="assets/images/proyectos/alethea.webp" alt="Logotipo de Alethea" width="200" height="200" loading="lazy">
+                                </div>
+                            </div>
+                            <div class="detail-footer">
+                                <ul class="chips">
+                                    <li>Kotlin</li>
+                                    <li>Android</li>
+                                    <li>XML</li>
+                                    <li>SQLite</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 08: Recetas de Cocina -->
+                    <article class="acc-item" data-category="backend">
+                        <div class="acc-summary">
+                            <div class="acc-left">
+                                <span class="acc-num">08</span>
+                                <div>
+                                    <h3>Recetas de Cocina — ASP.NET MVC + Web API</h3>
+                                    <p class="acc-one-line">Sistema web en C# con capas desacopladas, endpoints JSON y persistencia en SQL Server.</p>
+                                </div>
+                            </div>
+                            <div class="acc-right">
+                                <span class="acc-year">2025</span>
+                                <a class="code-link" href="https://github.com/KennethCarter1/Proyecto-Final-Ds4" target="_blank" rel="noopener noreferrer">Código ↗</a>
+                                <button class="acc-toggle" type="button" aria-expanded="false">Detalles +</button>
+                            </div>
+                        </div>
+                        <div class="acc-detail">
+                            <div class="detail-grid">
+                                <dl class="dossier-grid">
+                                    <div>
+                                        <dt>Problema</dt>
+                                        <dd>Separar la interfaz de usuario de la lógica de negocio y el acceso a datos mediante contratos HTTP estándar.</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Arquitectura</dt>
+                                        <dd>Web API en C# (.NET Framework) conectada a SQL Server (T-SQL) consumida por cliente ASP.NET MVC vía HttpClient.</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Mi rol</dt>
+                                        <dd>Modelado en SQL Server, desarrollo de endpoints CRUD en JSON e integración con las vistas MVC.</dd>
+                                    </div>
+                                </dl>
+                                <div class="detail-visual photo-box">
+                                    <img src="assets/images/proyectos/recetas-fondo.webp" alt="Vista de Recetas de Cocina" width="800" height="533" loading="lazy">
+                                </div>
+                            </div>
+                            <div class="detail-footer">
+                                <ul class="chips">
+                                    <li>C#</li>
+                                    <li>ASP.NET MVC</li>
+                                    <li>Web API</li>
+                                    <li>SQL Server</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- 03 / ARCHIVO -->
+            <section class="panel" id="archivo" aria-labelledby="titulo-archivo">
+                <p class="kicker">03 / ARCHIVO TÉCNICO</p>
+                <h2 id="titulo-archivo">Otros proyectos y prácticas de ingeniería.</h2>
+
+                <div class="archive-list">
+                    <div class="archive-row">
+                        <span class="ar-year">2026</span>
+                        <div class="ar-main">
+                            <strong>Invernadero Inteligente IoT</strong>
+                            <p>Broker MQTT serverless en EMQX Cloud para telemetría en tiempo real, control automático/manual y cierre de emergencia con PIN.</p>
+                        </div>
+                        <span class="ar-stack">MicroPython · EMQX · MQTT · SQLite</span>
+                        <span class="ar-link">—</span>
+                    </div>
+
+                    <div class="archive-row">
+                        <span class="ar-year">2026</span>
+                        <div class="ar-main">
+                            <strong>Red Empresarial Multisite</strong>
+                            <p>Topología WAN de 3 sedes (Panamá, Costa Rica, Colombia) con direccionamiento VLSM, segmentación VLAN, telefonía IP y WLC.</p>
+                        </div>
+                        <span class="ar-stack">Cisco Packet Tracer · VLSM · VLAN</span>
+                        <span class="ar-link">—</span>
+                    </div>
+
+                    <div class="archive-row">
+                        <span class="ar-year">2026</span>
+                        <div class="ar-main">
+                            <strong>Administrador de Órdenes</strong>
+                            <p>Aplicación Android CRUD para clientes, productos y órdenes con cálculo automático de subtotales y totales.</p>
+                        </div>
+                        <span class="ar-stack">Kotlin · SQLite · Android</span>
+                        <span class="ar-link"><a href="https://github.com/KennethCarter1/Administrador-de-Ordenes" target="_blank" rel="noopener noreferrer">GitHub ↗</a></span>
+                    </div>
+
+                    <div class="archive-row">
+                        <span class="ar-year">2026</span>
+                        <div class="ar-main">
+                            <strong>Registro de Aspirantes (RH)</strong>
+                            <p>Portal web de registro con autenticación cifrada, actualización de datos y seguimiento de estados para Recursos Humanos.</p>
+                        </div>
+                        <span class="ar-stack">PHP · MySQL · HTML/CSS</span>
+                        <span class="ar-link"><a href="https://github.com/KennethCarter1/Parcial2-Aspirantes" target="_blank" rel="noopener noreferrer">GitHub ↗</a></span>
+                    </div>
+
+                    <div class="archive-row">
+                        <span class="ar-year">2025</span>
+                        <div class="ar-main">
+                            <strong>PokéFinder</strong>
+                            <p>Buscador y comparador contra PokeAPI con caché en localStorage, historial persistente y favoritos.</p>
+                        </div>
+                        <span class="ar-stack">JavaScript · REST API · CSS</span>
+                        <span class="ar-link"><a href="https://github.com/KennethCarter1/Proyecto-Semestral-Pok-Finder" target="_blank" rel="noopener noreferrer">GitHub ↗</a></span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 04 / TRAYECTORIA (TIMELINE TÉCNICA) -->
+            <section class="panel" id="trayectoria" aria-labelledby="titulo-trayectoria">
+                <p class="kicker">04 / TRAYECTORIA</p>
+                <h2 id="titulo-trayectoria">Experiencia laboral, formación y certificación.</h2>
+
+                <div class="timeline-split">
+                    <div>
+                        <h3 class="subhead">EXPERIENCIA LABORAL</h3>
+                        <ol class="timeline">
+                            <li>
+                                <span class="tl-date">2026</span>
+                                <h4>Diseñador Gráfico y Producción Digital — Control Print</h4>
+                                <p>Ejecución de un promedio de 20 diseños diarios bajo plazos estrictos, preparación técnica de archivos y control de calidad operativo.</p>
+                            </li>
+                            <li>
+                                <span class="tl-date">2024</span>
+                                <h4>Técnico de Soporte y Redes — Telecom Green</h4>
+                                <p>Diagnóstico, instalación y configuración de routers, módems y equipos de red; mantenimiento preventivo y correctivo.</p>
+                            </li>
+                            <li>
+                                <span class="tl-date">2020</span>
+                                <h4>Asistente Operativo y Administrativo — Multiservicio Muñoz</h4>
+                                <p>Facturación diaria, control sistemático de registros documentales y apoyo técnico en instalaciones operativas.</p>
+                            </li>
+                        </ol>
+                    </div>
+
+                    <div>
+                        <h3 class="subhead">FORMACIÓN Y CERTIFICACIÓN</h3>
+                        <ol class="timeline">
+                            <li>
+                                <span class="tl-date">2024 – Actual</span>
+                                <h4>Licenciatura en Desarrollo y Gestión de Software — UTP</h4>
+                                <p>3.er año en curso en la Universidad Tecnológica de Panamá. Enfoque en backend, bases de datos, sistemas distribuidos e ingeniería de software.</p>
+                            </li>
+                            <li>
+                                <span class="tl-date">2019 – 2021</span>
+                                <h4>Bachiller en Informática — Escuela de Artes y Oficios</h4>
+                                <p>Formación técnica base en informática y sistemas.</p>
+                            </li>
+                            <li>
+                                <span class="tl-date">Certificación</span>
+                                <h4>Programación en Python — Cognitive Class</h4>
+                                <p>Fundamentos, estructuras de datos y desarrollo en Python.</p>
+                            </li>
+                            <li>
+                                <span class="tl-date">Idiomas</span>
+                                <h4>Español (Nativo) · Inglés (Técnico)</h4>
+                                <p>Lectura fluida de documentación técnica y entornos de desarrollo.</p>
+                            </li>
                         </ol>
                     </div>
                 </div>
-            </div>
-        </section>
+            </section>
 
-        <section class="formacion seccion" id="formacion" aria-labelledby="titulo-formacion">
-            <div class="contenedor">
-                <div class="encabezado-seccion" data-aparecer>
-                    <p class="sobrelinea">Formación y herramientas</p>
-                    <h2 id="titulo-formacion">Una base técnica en crecimiento constante.</h2>
-                    <p>Formación universitaria acompañada de proyectos reales en diferentes plataformas.</p>
-                </div>
+            <!-- 05 / STACK TÉCNICO -->
+            <section class="panel" id="stack" aria-labelledby="titulo-stack">
+                <p class="kicker">05 / STACK TÉCNICO</p>
+                <h2 id="titulo-stack">Especificación de herramientas.</h2>
 
-                <div class="formacion-cuadricula">
-                    <article class="tarjeta-formacion" data-aparecer>
-                        <div class="icono-formacion" aria-hidden="true">
-                            <i class="fa-solid fa-graduation-cap"></i>
-                        </div>
-                        <div>
-                            <p class="estado-formacion">En curso</p>
-                            <h3>Licenciatura en Desarrollo y Gestión de Software</h3>
-                            <p>Universidad Tecnológica de Panamá</p>
-                            <ul class="lista-simple">
-                                <li>Desarrollo web y móvil</li>
-                                <li>Diseño y gestión de bases de datos</li>
-                                <li>Programación orientada a objetos</li>
-                            </ul>
-                        </div>
-                    </article>
-
-                    <div class="panel-habilidades" data-aparecer>
-                        <div class="grupo-habilidad">
-                            <h3>Frontend</h3>
-                            <div class="lista-etiquetas">
-                                <span><i class="devicon-html5-plain" aria-hidden="true"></i> HTML</span>
-                                <span><i class="devicon-css3-plain" aria-hidden="true"></i> CSS</span>
-                                <span><i class="devicon-javascript-plain" aria-hidden="true"></i> JavaScript</span>
-                            </div>
-                        </div>
-                        <div class="grupo-habilidad">
-                            <h3>Backend y móvil</h3>
-                            <div class="lista-etiquetas">
-                                <span><i class="devicon-php-plain" aria-hidden="true"></i> PHP</span>
-                                <span><i class="devicon-csharp-plain" aria-hidden="true"></i> C#</span>
-                                <span><i class="devicon-kotlin-plain" aria-hidden="true"></i> Kotlin</span>
-                                <span><i class="devicon-java-plain" aria-hidden="true"></i> Java</span>
-                            </div>
-                        </div>
-                        <div class="grupo-habilidad">
-                            <h3>Datos y herramientas</h3>
-                            <div class="lista-etiquetas">
-                                <span><i class="devicon-mysql-original" aria-hidden="true"></i> MySQL</span>
-                                <span><i class="devicon-sqlite-plain" aria-hidden="true"></i> SQLite</span>
-                                <span><i class="devicon-microsoftsqlserver-plain" aria-hidden="true"></i> SQL Server</span>
-                                <span><i class="devicon-git-plain" aria-hidden="true"></i> Git</span>
-                                <span><i class="devicon-docker-plain" aria-hidden="true"></i> Docker</span>
-                            </div>
-                        </div>
+                <dl class="spec-sheet">
+                    <div class="spec-line">
+                        <dt>Lenguajes</dt>
+                        <dd>Java · Python · MicroPython · PHP · C# · Kotlin · SQL · JavaScript · HTML5 · CSS3</dd>
                     </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="proyectos seccion" id="proyectos" aria-labelledby="titulo-proyectos">
-            <div class="contenedor">
-                <div class="encabezado-seccion" data-aparecer>
-                    <h2 id="titulo-proyectos">Proyectos que convierten aprendizaje en soluciones.</h2>
-                    <p>Una selección de aplicaciones web, móviles y de escritorio desarrolladas durante mi formación.</p>
-                </div>
-
-                <div class="lista-proyectos-destacados">
-                    <article class="proyecto-destacado proyecto-elyra" data-aparecer>
-                        <div class="proyecto-imagen imagen-elyra">
-                            <img class="imagen-fondo-proyecto" src="assets/images/proyectos/elyra-fondo.webp" alt="Interfaz visual del proyecto Elyra" width="1200" height="800" loading="lazy">
-                            <img class="logo-proyecto logo-elyra" src="assets/images/proyectos/elyra-logo.webp" alt="Logotipo de Elyra" width="420" height="420" loading="lazy">
-                        </div>
-                        <div class="proyecto-informacion">
-                            <div class="proyecto-cabecera">
-                                <p class="tipo-proyecto">Plataforma web</p>
-                            </div>
-                            <h3>Elyra</h3>
-                            <p>Plataforma para descubrir y gestionar anime, películas y series con autenticación, recomendaciones, favoritos, comentarios, administración y estadísticas.</p>
-                            <div class="tecnologias-proyecto" aria-label="Tecnologías de Elyra">
-                                <span>PHP</span><span>JavaScript</span><span>MySQL</span><span>SOAP</span>
-                            </div>
-                            <a class="enlace-proyecto" href="https://github.com/KennethCarter1/Elyra-Web-Anime-Peliculas-Series" target="_blank" rel="noopener noreferrer">
-                                Ver repositorio <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-                            </a>
-                        </div>
-                    </article>
-
-                    <article class="proyecto-destacado proyecto-invertido" data-aparecer>
-                        <div class="proyecto-imagen imagen-alethea">
-                            <div class="decoracion-movil" aria-hidden="true"></div>
-                            <img class="logo-proyecto logo-alethea" src="assets/images/proyectos/alethea.webp" alt="Logotipo de la aplicación Alethea" width="200" height="200" loading="lazy">
-                            <p aria-hidden="true">Biblioteca móvil</p>
-                        </div>
-                        <div class="proyecto-informacion">
-                            <div class="proyecto-cabecera">
-                                <p class="tipo-proyecto">Aplicación Android</p>
-                            </div>
-                            <h3>Alethea</h3>
-                            <p>Aplicación móvil para administrar una biblioteca: catálogo, préstamos, favoritos y perfiles de usuario con almacenamiento local.</p>
-                            <p class="aporte-proyecto"><strong>Mi participación:</strong> perfil, préstamos, catálogo, favoritos, detalle de libros y colaboración en la base de datos.</p>
-                            <div class="tecnologias-proyecto" aria-label="Tecnologías de Alethea">
-                                <span>Kotlin</span><span>XML</span><span>SQLite</span><span>Android</span>
-                            </div>
-                            <a class="enlace-proyecto" href="https://github.com/KennethCarter1/Alethea" target="_blank" rel="noopener noreferrer">
-                                Ver repositorio <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-                            </a>
-                        </div>
-                    </article>
-
-                    <article class="proyecto-destacado" data-aparecer>
-                        <div class="proyecto-imagen imagen-recetas">
-                            <img class="imagen-fondo-proyecto" src="assets/images/proyectos/recetas-fondo.webp" alt="Fotografía de una receta utilizada en la aplicación" width="800" height="533" loading="lazy">
-                            <img class="logo-proyecto logo-recetas" src="assets/images/proyectos/recetas-logo.webp" alt="Logotipo del sistema de recetas" width="578" height="350" loading="lazy">
-                        </div>
-                        <div class="proyecto-informacion">
-                            <div class="proyecto-cabecera">
-                                <p class="tipo-proyecto">Aplicación web · Proyecto académico</p>
-                            </div>
-                            <h3>Recetas de Cocina</h3>
-                            <p>Sistema para gestionar recetas y usuarios mediante una arquitectura separada. La interfaz MVC consume una Web API usando solicitudes HTTP y datos JSON.</p>
-                            <div class="tecnologias-proyecto" aria-label="Tecnologías de Recetas de Cocina">
-                                <span>C#</span><span>ASP.NET MVC</span><span>Web API</span><span>SQL Server</span>
-                            </div>
-                            <a class="enlace-proyecto" href="https://github.com/KennethCarter1/Proyecto-Final-Ds4" target="_blank" rel="noopener noreferrer">
-                                Ver repositorio <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-                            </a>
-                        </div>
-                    </article>
-
-                    <article class="proyecto-destacado proyecto-invertido" data-aparecer>
-                        <div class="proyecto-imagen imagen-pokefinder">
-                            <img class="imagen-fondo-proyecto" src="assets/images/proyectos/pokefinder-app.webp" alt="Interfaz de búsqueda de Pokémon en PokéFinder" width="1672" height="941" loading="lazy">
-                        </div>
-                        <div class="proyecto-informacion">
-                            <div class="proyecto-cabecera">
-                                <p class="tipo-proyecto">Aplicación web</p>
-                            </div>
-                            <h3>PokéFinder</h3>
-                            <p>Buscador y comparador de Pokémon conectado a PokeAPI, con caché local, historial de búsquedas, favoritos y una experiencia visual de estilo brutalista.</p>
-                            <div class="tecnologias-proyecto" aria-label="Tecnologías de PokéFinder">
-                                <span>HTML</span><span>CSS</span><span>JavaScript</span><span>REST API</span>
-                            </div>
-                            <a class="enlace-proyecto" href="https://github.com/KennethCarter1/Proyecto-Semestral-Pok-Finder" target="_blank" rel="noopener noreferrer">
-                                Ver repositorio <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-                            </a>
-                        </div>
-                    </article>
-                </div>
-
-                <div class="otros-proyectos" data-aparecer>
-                    <div class="otros-proyectos-titulo">
-                        <p class="sobrelinea">Más experiencia práctica</p>
-                        <h3>Otros proyectos académicos</h3>
+                    <div class="spec-line">
+                        <dt>Bases de datos</dt>
+                        <dd>MySQL · SQL Server (T-SQL) · PostgreSQL · SQLite · phpMyAdmin · Modelado relacional</dd>
                     </div>
-                    <div class="cuadricula-proyectos-secundarios">
-                        <article class="proyecto-secundario">
-                            <div class="icono-proyecto-secundario"><i class="fa-brands fa-android" aria-hidden="true"></i></div>
-                            <p class="tipo-proyecto">Aplicación móvil</p>
-                            <h4>Administrador de Órdenes</h4>
-                            <p>Gestión de clientes, productos y órdenes con cálculos automáticos y persistencia local.</p>
-                            <div class="tecnologias-proyecto"><span>Kotlin</span><span>SQLite</span></div>
-                            <a class="enlace-proyecto" href="https://github.com/KennethCarter1/Administrador-de-Ordenes" target="_blank" rel="noopener noreferrer">
-                                Ver repositorio <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-                            </a>
-                        </article>
-                        <article class="proyecto-secundario">
-                            <div class="icono-proyecto-secundario"><i class="fa-solid fa-users" aria-hidden="true"></i></div>
-                            <p class="tipo-proyecto">Sistema web</p>
-                            <h4>Registro de Aspirantes</h4>
-                            <p>Registro, autenticación y seguimiento de solicitudes para un área de Recursos Humanos.</p>
-                            <div class="tecnologias-proyecto"><span>PHP</span><span>MySQL</span></div>
-                            <a class="enlace-proyecto" href="https://github.com/KennethCarter1/Parcial2-Aspirantes" target="_blank" rel="noopener noreferrer">
-                                Ver repositorio <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-                            </a>
-                        </article>
-                        <article class="proyecto-secundario">
-                            <div class="icono-proyecto-secundario"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></div>
-                            <p class="tipo-proyecto">Sistema web</p>
-                            <h4>Proyecto de Contabilidad</h4>
-                            <p>Aplicación organizada en modelos, vistas y controladores para procesos contables.</p>
-                            <div class="tecnologias-proyecto"><span>PHP</span><span>JavaScript</span></div>
-                            <a class="enlace-proyecto" href="https://github.com/KennethCarter1/Proyecto-Contabilidad" target="_blank" rel="noopener noreferrer">
-                                Ver repositorio <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-                            </a>
-                        </article>
+                    <div class="spec-line">
+                        <dt>DevOps y automatización</dt>
+                        <dd>Docker · Docker Compose · Podman · Git · GitHub · Webhooks · Zoho Flow · MQTT (EMQX Cloud) · GitHub Pages</dd>
                     </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="contacto seccion seccion-oscura" id="contacto" aria-labelledby="titulo-contacto">
-            <div class="contenedor contacto-contenido" data-aparecer>
-                <div>
-                    <p class="sobrelinea">Contacto</p>
-                    <h2 id="titulo-contacto">¿Tienes una oportunidad o un proyecto en mente?</h2>
-                </div>
-                <div>
-                    <p>Siempre estoy buscando ayudar a convertir ideas en soluciones que funcionen.</p>
-                    <p>Algunas de las tecnologías con las que puedo ayudarte:</p>
-                    <ul class="lista-contacto-tecnologias">
-                        <li>Desarrollo back-end con PHP / MySQL o C# / SQL Server</li>
-                        <li>Desarrollo front-end con HTML, CSS y JavaScript</li>
-                        <li>Aplicaciones móviles con Kotlin y SQLite</li>
-                        <li>Diseño y gestión de bases de datos</li>
-                        <li>Control de versiones con Git y despliegue con Docker</li>
-                    </ul>
-                    <p class="contacto-directo">Escríbeme a <a href="mailto:kenneth.jared1004@gmail.com">kenneth.jared1004@gmail.com</a> o llámame al <a href="tel:+50767773989">+507 6777-3989</a></p>
-                    <div class="contacto-redes">
-                        <a href="https://github.com/KennethCarter1" target="_blank" rel="noopener noreferrer" aria-label="GitHub de Kenneth"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
-                        <a href="https://www.linkedin.com/in/kenneth-carter-214a4a28b/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Kenneth"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
+                    <div class="spec-line">
+                        <dt>Entornos, QA y redes</dt>
+                        <dd>Linux · VS Code · Visual Studio · XAMPP · Despliegue web con SSL · Apache JMeter · OWASP ZAP · Diagnóstico de redes</dd>
                     </div>
+                </dl>
+            </section>
+
+            <!-- 06 / CONTACTO -->
+            <section class="panel panel-last" id="contacto" aria-labelledby="titulo-contacto">
+                <p class="kicker">06 / CONTACTO</p>
+                <h2 id="titulo-contacto">Disponible para oportunidades junior backend, full-stack y proyectos técnicos.</h2>
+                <p class="lead">
+                    Escríbeme directamente o descarga mi hoja de vida para conversar sobre cómo puedo aportar en tu equipo.
+                </p>
+
+                <div class="hero-cta">
+                    <a class="btn-solid" href="mailto:kenneth.jared1004@gmail.com">Enviar correo</a>
+                    <button class="btn-outline" id="copy-email" type="button" data-email="kenneth.jared1004@gmail.com">Copiar correo</button>
+                    <a class="btn-outline" href="assets/documents/Kenneth_CarterDGS.pdf" download="Kenneth_CarterDGS.pdf">Descargar CV (PDF)</a>
                 </div>
-            </div>
-        </section>
-    </main>
 
-    <footer class="pie-pagina">
-        <div class="contenedor pie-contenido">
-            <p>© <span id="anio-actual"></span> Kenneth Carter.</p>
-            <a href="https://github.com/KennethCarter1/Portafolio" target="_blank" rel="noopener noreferrer">Código del portafolio</a>
-        </div>
-    </footer>
+                <dl class="spec-sheet contact-sheet">
+                    <div class="spec-line">
+                        <dt>Correo</dt>
+                        <dd><a href="mailto:kenneth.jared1004@gmail.com">kenneth.jared1004@gmail.com</a></dd>
+                    </div>
+                    <div class="spec-line">
+                        <dt>Teléfono</dt>
+                        <dd><a href="tel:+50767773989">+507 6777-3989</a></dd>
+                    </div>
+                    <div class="spec-line">
+                        <dt>GitHub</dt>
+                        <dd><a href="https://github.com/KennethCarter1" target="_blank" rel="noopener noreferrer">github.com/KennethCarter1 ↗</a></dd>
+                    </div>
+                    <div class="spec-line">
+                        <dt>LinkedIn</dt>
+                        <dd><a href="https://www.linkedin.com/in/kenneth-carter-214a4a28b/" target="_blank" rel="noopener noreferrer">linkedin.com/in/kenneth-carter-214a4a28b ↗</a></dd>
+                    </div>
+                </dl>
 
-    <button class="boton-subir" type="button" aria-label="Volver al inicio" title="Volver al inicio">
-        <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
-    </button>
+                <footer class="canvas-footer">
+                    <span>© <span id="current-year">2026</span> KENNETH CARTER</span>
+                    <div class="footer-links">
+                        <a href="https://github.com/KennethCarter1/Portafolio" target="_blank" rel="noopener noreferrer">Código fuente ↗</a>
+                        <a href="#perfil">Subir ↑</a>
+                    </div>
+                </footer>
+            </section>
+        </main>
+    </div>
 
-    <script src="js/main.js"></script>
+    <script src="js/main.js?v=5"></script>
 </body>
 </html>
